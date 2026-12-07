@@ -11,10 +11,9 @@ Cooking currently:
 ---
 
 New Housestyle:
-
-Python3 stdlib
-Curses TUI
-Bash
+- Python3 stdlib
+- Curses TUI
+- Bash
 
 ---
 
